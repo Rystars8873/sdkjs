@@ -16,5 +16,4 @@ jobs:
         python-version: '3.10'
     - name: Add conda to system path
       run: |
-         python ./build/build.py --develop --desktop --mobile --product
-        
+         python ./build/build.py
